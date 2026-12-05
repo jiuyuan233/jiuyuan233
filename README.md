@@ -2,8 +2,6 @@
 
 # Lucas
 
-<img src="assets/girl.jpg" width="320" align="right" alt="">
-
 - 🏔 **26 级大一**，想当赛车手
 - 🐧 日常折腾 **Linux**、路由器和各种板子
 - 🥁 架子鼓 · 🛹 滑板
@@ -11,7 +9,7 @@
 
 > *Where possible begins*
 
-<br clear="all">
+<p align="center"><img src="assets/girl.jpg" width="620" alt="滑板女孩"></p>
 
 ## 🚀 项目
 
@@ -38,4 +36,4 @@
 
 ---
 
-🖼 图：[Ohtreeart黑嘴](https://www.pixiv.net/artworks/129873729)（山）· [情郁恋](https://www.pixiv.net/artworks/152049138)（少女）— 来自 Pixiv
+🖼 图：[タロウ](https://www.pixiv.net/artworks/60488005)（山）· [jonsun](https://www.pixiv.net/artworks/144926936)（滑板女孩）— 来自 Pixiv
