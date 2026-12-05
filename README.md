@@ -11,17 +11,15 @@
 
 > *Where possible begins*
 
-## 🚀 项目
+### 🚀 项目
 
-| 项目 | 说明 |
-|---|---|
-| [**personal-assistant**](https://github.com/jiuyuan233/personal-assistant) | 定时聚合作业、校园公告和课表，生成任务清单并推送飞书 |
-| [**wool-gathering**](https://github.com/jiuyuan233/wool-gathering) | 全网 AI 与游戏的免费福利自动收集，每天定时更新 |
-| [**netdisk-actions**](https://github.com/jiuyuan233/netdisk-actions) | 网盘下载机：OpenList 加 GitHub Actions，下载完发飞书通知 |
-| [**college-info-gap**](https://github.com/jiuyuan233/college-info-gap) | 破除大学生信息差：学业规划、奖助学金、竞赛、实习求职 |
-| [**hacknetgame**](https://github.com/jiuyuan233/hacknetgame) | Hacknet 风格的 Linux 命令行学习游戏 |
+- [**personal-assistant**](https://github.com/jiuyuan233/personal-assistant) — 定时聚合作业、校园公告和课表，生成任务清单并推送飞书
+- [**wool-gathering**](https://github.com/jiuyuan233/wool-gathering) — 全网 AI 与游戏的免费福利自动收集，每天定时更新
+- [**netdisk-actions**](https://github.com/jiuyuan233/netdisk-actions) — 网盘下载机：OpenList 加 GitHub Actions，下载完发飞书通知
+- [**college-info-gap**](https://github.com/jiuyuan233/college-info-gap) — 破除大学生信息差：学业规划、奖助学金、竞赛、实习求职
+- [**hacknetgame**](https://github.com/jiuyuan233/hacknetgame) — Hacknet 风格的 Linux 命令行学习游戏
 
-## 🧰 技术栈
+### 🧰 技术栈
 
 <img src="assets/147608848.jpg" width="320" align="left" alt="">
 
@@ -32,7 +30,7 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-## 🌐 联系
+### 🌐 联系
 
 [**GitHub**](https://github.com/jiuyuan233) · [**Bilibili**](https://space.bilibili.com/411883458) · [**linux.do**](https://linux.do/u/jiuyuan/summary)
 
