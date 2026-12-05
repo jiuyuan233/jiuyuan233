@@ -2,14 +2,14 @@
 
 # Lucas
 
+<img src="assets/girl.jpg" width="320" align="right" alt="滑板女孩">
+
 - 🏔 **26 级大一**，想当赛车手
 - 🐧 日常折腾 **Linux**、路由器和各种板子
 - 🥁 架子鼓 · 🛹 滑板
 - 🔧 正在学：PCB 设计 / 焊接 / 嵌入式
 
 > *Where possible begins*
-
-<p align="center"><img src="assets/girl.jpg" width="620" alt="滑板女孩"></p>
 
 ## 🚀 项目
 
