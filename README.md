@@ -2,7 +2,7 @@
 
 # Lucas
 
-<img src="assets/girl.jpg" width="320" align="right" alt="滑板女孩">
+<img src="assets/skate.jpg" width="320" align="right" alt="滑板女孩">
 
 - 🏔 **26 级大一**，想当赛车手
 - 🐧 日常折腾 **Linux**、路由器和各种板子
