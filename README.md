@@ -1,8 +1,8 @@
-<img src="assets/banner.jpg" width="100%" alt="山">
+<img src="assets/117837386.jpg" width="100%" alt="去远方">
 
 # Lucas
 
-<img src="assets/skate.jpg" width="320" align="right" alt="滑板女孩">
+<img src="assets/144926936.jpg" width="320" align="right" alt="滑板女孩">
 
 - 🏔 **26 级大一**，想当赛车手
 - 🐧 日常折腾 **Linux**、路由器和各种板子
@@ -23,6 +23,8 @@
 
 ## 🧰 技术栈
 
+<img src="assets/147608848.jpg" width="320" align="left" alt="">
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
@@ -36,4 +38,4 @@
 
 ---
 
-🖼 图：[诗音酱sion](https://www.pixiv.net/artworks/117837386)（山）· [jonsun](https://www.pixiv.net/artworks/144926936)（滑板女孩）— 来自 Pixiv
+🖼 图：[诗音酱sion](https://www.pixiv.net/artworks/117837386)（山）· [jonsun](https://www.pixiv.net/artworks/144926936)（滑板女孩）· [田中Jオーラル](https://www.pixiv.net/artworks/147608848)（ミヅキ）— 来自 Pixiv
